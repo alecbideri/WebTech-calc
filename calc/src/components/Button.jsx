@@ -1,4 +1,4 @@
-// src/components/Button.jsx
+
 import React from 'react';
 
 const Button = ({ value, onClick, className = '', span = 1 }) => (

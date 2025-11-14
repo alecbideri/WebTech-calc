@@ -1,4 +1,4 @@
-// src/components/Display.jsx
+
 import React from 'react';
 
 const Display = ({ value }) => (

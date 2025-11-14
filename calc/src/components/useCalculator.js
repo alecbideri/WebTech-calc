@@ -1,4 +1,4 @@
-// src/components/useCalculator.js
+
 import { useState } from 'react';
 
 export const useCalculator = () => {
